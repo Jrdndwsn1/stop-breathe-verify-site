@@ -12,9 +12,9 @@ The app's code is in a separate private repository.
 Add an entry to `videos.json`:
 
 ```json
-{ "lesson": 3, "url": "https://example-video-host/…/playlist.m3u8", "title": "How AI changes scams" }
+{ "lesson": 3, "url": "https://youtu.be/VIDEO_ID", "title": "How AI changes scams" }
 ```
 
 - `lesson`: the lesson number, 1 to 20.
-- `url`: the video's https address from the video hosting service (an HLS `.m3u8` stream with captions, or an `.mp4`).
-- `title` (optional): shown on the phone's lock screen while the video plays.
+- `url`: the video's YouTube link (any normal form, such as `https://youtu.be/…`). Upload it as **Unlisted** with embedding allowed; Private videos will not play.
+- `title` (optional): read out by screen readers for the player.
