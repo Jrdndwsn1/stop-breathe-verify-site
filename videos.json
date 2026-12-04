@@ -1,4 +1,13 @@
 {
   "about": "Lesson videos for the Stop, Breathe, Verify app. Each entry: lesson number (1-20), the video's https web address, and an optional title.",
-  "videos": []
+  "videos": [
+    {
+      "lesson": 1,
+      "url": "https://youtu.be/L5ByAoXmY_0"
+    },
+    {
+      "lesson": 2,
+      "url": "https://youtu.be/81BPtflXZN0"
+    }
+  ]
 }
